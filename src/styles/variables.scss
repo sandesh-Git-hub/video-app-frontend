@@ -1,0 +1,23 @@
+:root {
+  --color-white: #ffffff;
+  --color-black: #000;
+  --color-base: #41444b;
+  --color-header: #e1b97b;
+  --color-box-shadow: #e1b97b;
+  --color-btn: #228b22;
+  --color-error: #ff0000;
+
+  --bold-font: 700;
+
+  --page-left-padding: 20px;
+  --page-right-padding: 20px;
+
+  --xs-size: 4px;
+  --sm-size: 8px;
+  --md-size: 16px;
+  --lg-size: 24px;
+  --xl-size: 32px;
+
+  --blur-left: linear-gradient(to right, #000, rgba(0, 0, 0, 0.8) 77%, #0000);
+  --blur-bottom: linear-gradient(to top, #000, rgba(0, 0, 0, 0.8) 40%, #0000);
+}

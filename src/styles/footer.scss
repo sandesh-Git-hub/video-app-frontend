@@ -1,0 +1,12 @@
+footer {
+  border-top: 1px solid var(--color-white);
+  color: var(--color-white);
+  text-align: center;
+  height: 60px;
+  width: 100%;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}

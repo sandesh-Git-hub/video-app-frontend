@@ -1,0 +1,5 @@
+node_modules/
+public/
+.env
+eslint.config.mjs
+.DS_Store

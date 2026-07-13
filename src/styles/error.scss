@@ -1,0 +1,25 @@
+.error-container {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  width: 350px;
+  transform: translate(-50%, -10%);
+  border: 1px solid;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+
+  .btn-retry {
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 300px;
+    transition: width 0.6s ease;
+
+    &:hover {
+      width: 315px;
+    }
+  }
+}

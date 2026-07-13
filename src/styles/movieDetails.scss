@@ -1,0 +1,158 @@
+.movie-details {
+  position: relative;
+  .movie-img {
+    width: 100%;
+    height: 700px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      background: var(--blur-left);
+      width: 500px;
+      height: 100%;
+      top: 0;
+      left: 0;
+      opacity: 0.8;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 200px;
+      background: var(--blur-bottom);
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .movie-info {
+    position: absolute;
+    left: var(--page-right-padding);
+    bottom: 100px;
+    max-width: 500px;
+
+    > div {
+      margin-bottom: 10px;
+    }
+
+    .movie-name {
+      font-family: fantasy;
+      font-size: 60px;
+      margin-top: 10px;
+      color: var(--color-header);
+    }
+
+    .movie-description {
+      font-size: var(--lg-size);
+    }
+
+    .movie-rating {
+      color: #00ffff;
+      font-size: 20px;
+      font-weight: var(--bold-font);
+    }
+
+    .favourite-btn {
+      background-color: transparent;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      margin-left: 10px;
+    }
+
+    .favourite-btn:hover {
+      background-color: var(--color-base);
+    }
+
+    .favourite-btn i {
+      color: white;
+      font-size: 20px;
+      transition:
+        transform 0.3s,
+        color 0.3s;
+    }
+
+    .favourite-btn.favourited i {
+      color: red;
+      transform: scale(1.2);
+    }
+  }
+
+  .btn-play {
+    display: flex;
+    align-items: center;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.2);
+    justify-content: start;
+    gap: 10px;
+    font: var(--bold-font);
+    color: var(--color-btn);
+
+    .icon-shape {
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 12px 0 12px 20px;
+      border-color: transparent transparent transparent var(--color-btn);
+      margin-left: 6px;
+      transition: all 0.2s ease-in-out;
+    }
+    &:hover {
+      background: #66fcf1;
+      box-shadow: 0 0 25px rgba(102, 252, 241, 0.6);
+      transform: scale(1.08);
+
+      .icon-shape {
+        border-color: transparent transparent transparent #0b0c10;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .movie-img {
+      height: 400px;
+      &::before {
+        display: none;
+      }
+
+      &::after {
+        height: 300px;
+      }
+    }
+    .movie-info {
+      width: 350px;
+      bottom: 40px;
+
+      .movie-name {
+        font-size: var(--xl-size);
+      }
+
+      .movie-description,
+      .movie-rating {
+        font-size: var(--md-size);
+      }
+
+      .read-more-link {
+        color: var(--color-header);
+        text-decoration: underline;
+      }
+    }
+  }
+}

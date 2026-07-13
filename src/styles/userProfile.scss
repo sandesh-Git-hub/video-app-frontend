@@ -1,0 +1,39 @@
+.menu-container {
+  position: relative;
+  display: inline-block;
+  width: 140px;
+
+  &:hover .menu-trigger {
+    font-weight: bold;
+  }
+
+  .menu-trigger {
+    padding-left: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .menu-popup {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--color-base);
+    z-index: 10;
+    width: 140px;
+
+    .menu-item {
+      color: var(--color-white);
+      padding: 10px;
+      text-decoration: none;
+      display: block;
+      font-size: 14px;
+
+      &:hover {
+        font-weight: bold;
+        background-color: var(--color-white);
+        color: var(--color-base);
+      }
+    }
+  }
+}
